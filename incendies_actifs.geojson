@@ -6,13 +6,13 @@
       "properties": {
         "Nom": "Ventillon",
         "FRP": 41.1,
-        "Detections": 58
+        "Detections": 62
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          4.88772,
-          43.44012
+          4.88743,
+          43.44005
         ]
       }
     }
