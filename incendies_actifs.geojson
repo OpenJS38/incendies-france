@@ -1,35 +1,4 @@
 {
   "type": "FeatureCollection",
-  "features": [
-    {
-      "type": "Feature",
-      "properties": {
-        "Nom": "Le Val d'Asse",
-        "FRP": 29.5,
-        "Detections": 2
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          5.96457,
-          43.89107
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "Nom": "Tombalacce",
-        "FRP": 55.1,
-        "Detections": 1
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          8.97025,
-          42.52975
-        ]
-      }
-    }
-  ]
+  "features": []
 }
